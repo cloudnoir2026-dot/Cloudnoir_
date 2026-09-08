@@ -384,7 +384,7 @@ ${operatorList}`;
 			if (OWNER.includes(uid)) {
 
 				return message.reply(
-					`👑 𝐍𝐀𝐌𝐄 : ${name}\n` +
+					`👑 𝐍𝐀𝐌𝐄 : ${AHNAF}\n` +
 					`🆔 𝐔𝐈𝐃 : ${uid}\n` +
 					`𝐑𝐎𝐋𝐄 : 𝐌𝐀𝐈𝐍 𝐎𝐖𝐍𝐄𝐑`
 				);
